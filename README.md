@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/zeus-panel.svg" width="100%" alt="Z E U S — ALIBODAMA project preview" />
+</div>
+
 <p align="center">
   🇬🇧 <a href="README.md">English</a> &nbsp;|&nbsp;
   <a href="README.fa.md">فارسی</a> 🇮🇷 
